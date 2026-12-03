@@ -1,0 +1,26 @@
+def find_boundary(nums, target, find_first):
+    left = 0
+    right = len(nums) - 1
+    answer = -1
+
+    while left <= right:
+        mid = (left + right) // 2
+
+        if nums[mid] == target:
+            answer = mid
+            if find_first:
+                right = mid - 1
+            else:
+                left = mid + 1
+        elif nums[mid] < target:
+            left = mid + 1
+        else:
+            right = mid - 1
+
+    return answer
+
+n = int(input("Enter the number of elements : "))
+nums = list(map(int, input("Enter the sorted numbers : ").split()))
+target = int(input("Enter the target : "))
+
+print(find_boundary(nums, target, True), find_boundary(nums, target, False))
