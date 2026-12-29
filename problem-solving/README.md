@@ -23,6 +23,7 @@ Solutions are grouped by difficulty and include Python and Java implementations 
 | Special Substrings | — | [Java](intermediate/SpecialSubstrings.java) | String interval reasoning |
 | Two Sum on Sorted Input | — | [Java](intermediate/TwoSumSorted.java) | Two pointers |
 | Product Except Self | — | [Java](intermediate/ProductExceptSelf.java) | Prefix and suffix products |
+| Quad-Tree Intersection | [Python](../python/problem-solving/intermediate/quad-tree-intersection.py) | — | Quad-tree recursion, bitwise OR, tree compression |
 | Valid Palindrome | — | [Java](intermediate/ValidPalindrome.java) | Two pointers |
 
 ## Run examples
