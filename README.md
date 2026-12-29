@@ -80,6 +80,7 @@ The following exercises are currently available in both Python and Java.
 | Topic | Python | Java | Concepts |
 |---|---|---|---|
 | Delete and Earn | [Python](python/problem-solving/intermediate/delete-and-earn.py) | — | Dynamic programming, frequency counting, House Robber pattern |
+| Quad-Tree Intersection | [Python](python/problem-solving/intermediate/quad-tree-intersection.py) | — | Quad-tree recursion, bitwise OR, tree compression |
 
 
 Algorithm and data-structure problems are organized by difficulty, with Python and Java implementations where available.
