@@ -75,6 +75,12 @@ The following exercises are currently available in both Python and Java.
 |---|---|---|---|
 | Two Sum Using Set | [Python](python/problem-solving/easy/two-sum-using-set.py) | [Java](java/problem-solving/easy/TwoSumUsingSet.java) | Arrays, hashing, sets, complement lookup, O(n) |
 
+### Intermediate Problems
+
+| Topic | Python | Java | Concepts |
+|---|---|---|---|
+| Delete and Earn | [Python](python/problem-solving/intermediate/delete-and-earn.py) | — | Dynamic programming, frequency counting, House Robber pattern |
+
 
 Algorithm and data-structure problems are organized by difficulty, with Python and Java implementations where available.
 
